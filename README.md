@@ -7,6 +7,25 @@
 <br>
 
 <h1 align="center">Welcome to My GitHub Portfolio</h1>
+<h3 align="center">Software Engineering | Artificial Intelligence | Cybersecurity</h3>
+<div align="center">
+  <img src="cybersecurity-banner.png"
+       alt="Zain ul Abideen - AI and Cybersecurity"
+       width="100%">
+</div>
+
+<br>
+
+<h1 align="center">Welcome to My GitHub Portfolio</h1>
+<h3 align="center">Software Engineering | Artificial Intelligence | Cybersecurity</h3><div align="center">
+  <img src="cybersecurity-banner.png"
+       alt="Zain ul Abideen - AI and Cybersecurity"
+       width="100%">
+</div>
+
+<br>
+
+<h1 align="center">Welcome to My GitHub Portfolio</h1>
 <h3 align="center">Software Engineering | Artificial Intelligence | Cybersecurity</h3><div align="center">
 
 <img src="assets/banner.svg" alt="Zain Ul Abideen - Software Engineer" width="100%"/>
