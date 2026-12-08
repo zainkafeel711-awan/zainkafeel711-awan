@@ -1,6 +1,58 @@
 
 <div align="center">
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&pause=600&color=00D9FF&center=true&vCenter=true&width=950&height=110&lines=Hello%2C+I%27m+Zain+ul+Abideen!;Software+Engineering+Student;Passionate+About+Learning+C%2B%2B;Exploring+Python+%26+Programming;Cybersecurity+Is+My+Main+Area+of+Focus;Interested+in+Artificial+Intelligence;Learning+Today%2C+Building+Tomorrow!" alt="Animated Typing Introduction"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/Student-Software%20Engineering-blue?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Main%20Focus-Cybersecurity-red?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Learning-C%2B%2B%20%7C%20Python-yellow?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Interest-Artificial%20Intelligence-purple?style=for-the-badge"/>
+
+</div>
+
+---
+
+<h2 align="center">👨‍💻 Zain ul Abideen</h2>
+
+<h3 align="center">Aspiring Software Engineer | Cybersecurity Enthusiast</h3>
+
+<p align="center">
+  🎓 Roll Number: SE 09 2026
+</p>
+
+### 🚀 About Me
+
+Hello! I am Zain ul Abideen, a beginner Software Engineering student with a strong passion for technology, programming, and continuous learning.
+
+- 🌱 Currently learning C++ and Python.
+- 🛡️ Main area of focus: Cybersecurity.
+- 🤖 Interested in Artificial Intelligence.
+- 💻 Exploring software development and programming.
+- 🎯 Focused on building practical skills through projects.
+- 🚀 Working towards becoming a professional Software Engineer.
+
+### 🎯 My Areas of Focus
+
+| Technology | My Interest |
+|---|---|
+| C++ | Programming fundamentals |
+| Python | Programming and automation |
+| Cybersecurity | Main career interest |
+| Artificial Intelligence | Future learning |
+| Software Engineering | Professional development |
+
+<div align="center">
+
+### 💡 My Philosophy
+
+**"Learn with Passion. Code with Purpose. Secure the Future."**
+
+</div>
+
+<div align="center">
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&pause=1000&color=00D9FF&center=true&vCenter=true&width=850&height=100&lines=Hello%2C+I+am+Zain+ul+Abideen!;Software+Engineering+Student;Roll+Number%3A+SE+09+2026;Beginner+in+Software+Engineering;Passionate+about+Learning+New+Technologies;Exploring+AI+%26+Cybersecurity;Always+Learning%2C+Building+%26+Improving!" alt="Animated Introduction" />
 
 </div>
