@@ -1,4 +1,38 @@
 
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&pause=1000&color=00D9FF&center=true&vCenter=true&width=850&height=100&lines=Hello%2C+I+am+Zain+ul+Abideen!;Software+Engineering+Student;Roll+Number%3A+SE+09+2026;Beginner+in+Software+Engineering;Passionate+about+Learning+New+Technologies;Exploring+AI+%26+Cybersecurity;Always+Learning%2C+Building+%26+Improving!" alt="Animated Introduction" />
+
+</div>
+
+<h1 align="center">👨‍💻 Zain ul Abideen</h1>
+
+<h3 align="center">
+Software Engineering Student | AI & Cybersecurity Enthusiast
+</h3>
+
+<p align="center">
+  🌱 Beginner Software Engineer | 🚀 Lifelong Learner | 💻 Future Developer
+</p>
+
+---
+
+## 👋 About Me
+
+Hello! I am **Zain ul Abideen**, a beginner Software Engineering student.
+
+- 🎓 Studying Software Engineering.
+- 🆔 Roll Number: SE 09 2026.
+- 🌱 Currently learning C++, Java and Python.
+- 🤖 Interested in Artificial Intelligence.
+- 🛡️ Passionate about Cybersecurity.
+- 💡 Always excited to learn new skills and technologies.
+- 🚀 My goal is to become a professional Software Engineer.
+
+**My Motto:** Learn Today, Build Tomorrow, Innovate Forever!
+
+</div>
+
 
 ---
 
