@@ -45,7 +45,8 @@ I am building a strong base in programming and problem solving, and I enjoy turn
     <td align="center"><img src="assets/cybersecurity.svg" width="300" alt="Cybersecurity"/></td>
   </tr>
 </table>
-</div>
+</div><img width="2048" height="768" alt="cybersecurity-banner png" src="https://github.com/user-attachments/assets/65862a94-d837-4eea-aa3b-a9a58f52e0cc" />
+
 
 ---
 
