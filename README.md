@@ -1,3 +1,6 @@
+<img width="1920" height="667" alt="image" src="https://github.com/user-attachments/assets/9d68594b-74aa-40a4-9f04-3b7adfc24c85" />![Uploading image.png…]()
+
+
 <div align="center">
 
 <img src="assets/banner.svg" alt="Zain Ul Abideen - Software Engineer" width="100%"/>
