@@ -1,9 +1,6 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-REPOSITORY/main/cybersecurity-banner.png" width="100%">
-</p>![Uploading image.png…]()
-
-
-
+</p> ![Uploading image.png…]()
 
 <div align="center">
 
