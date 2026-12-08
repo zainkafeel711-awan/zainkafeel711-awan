@@ -7,7 +7,7 @@
 
 <img src="https://img.shields.io/badge/Student-Software%20Engineering-blue?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Main%20Focus-Cybersecurity-red?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Learning-C%2B%2B%20%7C%20Python-yellow?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Learning-C%2B%2B%20%7C%20C++-yellow?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Interest-CYBER%20SECURITY-purple?style=for-the-badge"/>
 
 </div>
