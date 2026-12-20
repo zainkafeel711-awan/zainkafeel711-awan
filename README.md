@@ -136,6 +136,13 @@ Cybersecurity is about protecting systems, networks and data from attacks.
 > ⚖️ I only practise security skills **legally and ethically**, on systems I own or have permission to test.
 
 ---
+## 🔐 Cyber Security & Ethical Hacking
+
+Learning Python, Network Security, 
+Ethical Hacking, and Cyber Defense.
+
+![Cyber Security](your-image-url)![Uploading image.png…]()
+
 
 ## 🤖 Artificial Intelligence
 
