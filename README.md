@@ -141,7 +141,7 @@ Cybersecurity is about protecting systems, networks and data from attacks.
 Learning Python, Network Security, 
 Ethical Hacking, and Cyber Defense.
 
-![Cyber Security](your-image-url)![Uploading image.png…]()
+![Cyber Security](your-image-url)
 
 
 ## 🤖 Artificial Intelligence
