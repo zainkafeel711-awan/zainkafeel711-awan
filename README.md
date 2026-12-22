@@ -1,3 +1,7 @@
+
+<img width="486" height="274" alt="Capture PNG244" src="https://github.com/user-attachments/assets/18e4dcba-2f64-4535-a4ed-5893329ceef8" />
+
+
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&pause=600&color=00D9FF&center=true&vCenter=true&width=950&height=110&lines=Hello%2C+I%27m+Zain+ul+Abideen!;Software+Engineering+Student;Passionate+About+Learning+C%2B%2B;Exploring+Python+%26+Programming;Cybersecurity+Is+My+Main+Area+of+Focus;Interested+in+Artificial+Intelligence;Learning+Today%2C+Building+Tomorrow!" alt="Animated Typing Introduction"/>
