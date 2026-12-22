@@ -125,6 +125,9 @@ Python is a beginner-friendly language with simple syntax. It is widely used for
 ---
 
 ## 🔐 Cybersecurity
+<img width="534" height="352" alt="1233" src="https://github.com/user-attachments/assets/b2f87f6d-1a4d-4667-bc60-c63064277da3" />
+
+
 
 Cybersecurity is about protecting systems, networks and data from attacks.
 
@@ -146,6 +149,7 @@ Ethical Hacking, and Cyber Defense.
 
 
 ## 🤖 Artificial Intelligence
+<img width="486" height="274" alt="Capture PNG244" src="https://github.com/user-attachments/assets/738750df-274b-4b44-bb99-67162fc30dc5" />
 
 - 🧠 Understanding how machine learning models learn from data
 - 🔌 Learning to build small apps that use AI tools and APIs
