@@ -86,6 +86,8 @@ I am building a strong base in programming and problem solving, and I enjoy turn
 
 
 ## 💻 Software Engineering
+<img width="427" height="285" alt="Capture" src="https://github.com/user-attachments/assets/d732c012-27b9-49d3-ae84-c485ce383b3b" />
+
 
 Software engineering is the practice of planning, designing, building, testing and maintaining software in an organised way.
 
