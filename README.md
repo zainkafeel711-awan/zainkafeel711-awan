@@ -13,11 +13,6 @@
 <img src="https://img.shields.io/badge/Learning-C%2B%2B%20%7C%20C++-yellow?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Interest-CYBER%20SECURITY-purple?style=for-the-badge"/>
 
-## 👀 Profile Visitors
-
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS)
-
-
 </div>
 
 ---
