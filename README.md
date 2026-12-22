@@ -1,5 +1,5 @@
 
-<img width="486" height="274" alt="Capture PNG244" src="https://github.com/user-attachments/assets/18e4dcba-2f64-4535-a4ed-5893329ceef8" />
+<img width="886" height="374" alt="Capture PNG244" src="https://github.com/user-attachments/assets/18e4dcba-2f64-4535-a4ed-5893329ceef8" />
 
 
 <div align="center">
