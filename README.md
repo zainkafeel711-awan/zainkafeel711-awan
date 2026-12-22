@@ -86,7 +86,8 @@ I am building a strong base in programming and problem solving, and I enjoy turn
 
 
 ## 💻 Software Engineering
-<img width="427" height="285" alt="Capture" src="https://github.com/user-attachments/assets/d732c012-27b9-49d3-ae84-c485ce383b3b" />
+
+<img width="453" height="195" alt="Capture PNG125565" src="https://github.com/user-attachments/assets/3a9ff52f-3f6a-4651-8645-8d1a85ee78fe" />
 
 
 Software engineering is the practice of planning, designing, building, testing and maintaining software in an organised way.
@@ -144,8 +145,6 @@ Cybersecurity is about protecting systems, networks and data from attacks.
 
 Learning Python, Network Security, 
 Ethical Hacking, and Cyber Defense.
-
-![Cyber Security](your-image-url)
 
 
 ## 🤖 Artificial Intelligence
