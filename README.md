@@ -1,9 +1,3 @@
-blob:https://chatgpt.com/7133717f-44ea-43f0-9d0f-87da7bdfde8a## 🔐 Cyber Security & Ethical Hacking
-
-Learning Python, Network Security, 
-Ethical Hacking, and Cyber Defense.
-
-![Cyber Security](your-image-url)
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&pause=600&color=00D9FF&center=true&vCenter=true&width=950&height=110&lines=Hello%2C+I%27m+Zain+ul+Abideen!;Software+Engineering+Student;Passionate+About+Learning+C%2B%2B;Exploring+Python+%26+Programming;Cybersecurity+Is+My+Main+Area+of+Focus;Interested+in+Artificial+Intelligence;Learning+Today%2C+Building+Tomorrow!" alt="Animated Typing Introduction"/>
